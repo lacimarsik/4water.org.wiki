@@ -13,3 +13,5 @@ This wiki uses the [Markdown](http://daringfireball.net/projects/markdown/) synt
 Feel free to add any page that will help us develop the [4water.org](http://4water.org) site.
 
 Have fun!
+
+![Screenshot of 4water.org](http://www.marsik.sk/laci/4water/github/screen.png)

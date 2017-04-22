@@ -16,7 +16,7 @@ Below is excerpt of how it is done, so you don't read the whole articles :)
 * Following task is just to go through what is said under `Tools->Network Setup`: Other `define` directives need to be added to `wp-config.php` and `.htaccess` file needs to be created with specific content. In DB: Suddendly new tables arise: `wp_blogs wp_blog_versions wp_signups wp_site wp_sitemeta wp_registration_log`, where only the first is of an importance as it is a summary of all sites you have.
 * Once setup is done, My Sites option appears in top menu in WP Admin. You can create any number of Sites through it! After creating a new site, `wp_X_` tables are created (where X is an id of the new site). It's good to play with creating sites a little later when all is ready, but up to you ;)
 
-![screen.png](https://bitbucket.org/repo/Bjd6yM/images/1305752951-screen.png)
+![multisite.png](http://www.marsik.sk/laci/4water/github/multisite.png)
 
 _Note: There is a plugin (that we won't use, just for info) [WPMU Domain Mapping](https://wordpress.org/plugins/wordpress-mu-domain-mapping) that can help us achieve that each site can use its own domain, if we're up to it one day (dance4water.org / climbing4water.org) it can be a good idea for better propagation of individual activities._
 
@@ -95,15 +95,15 @@ Lastly, some useful tips, for creating sites, and how to navigate in wp-admin no
 ##Tips for wp-admin
 - TIP1: there is new `wp-admin/network` URL - it looks almost the same as normal wp-admin, but don't be fooled, it's different ... `4water.org/wp-admin` is to be considered an admin for a root 4Water site, whereas `4water.org/wp-admin/network` is SuperAdmin for all networks and sites! In UI you can get to Network admin when unrolling `My Sites` top menu item, it is listed first. Once in Network Admin, you can see you have other left menu items than you were used to!! Particularly, there is the NETWORKS menu item, to manage networks. Also, the Plugins / Appearance over here have some intriguing 'Network Activate'/'Network Deactivate' action buttons for plugins, and 'Network Enable / Disable' for themes. As expected, you can use this to enable Plugin / Theme globally.
 
-![screen.png](https://bitbucket.org/repo/Bjd6yM/images/1699121437-screen.png)
+![multisite2.png](http://www.marsik.sk/laci/4water/github/multisite2.png)
 
 - TIP2: as a superadmin, you can access all wp-admins of all sites! So, `prague/wp-admin` and `prague/dance/wp-admin` are all different admins. Watch out, in Chrome when I first put `prague/dance/wp-admin` it redirects me to root `wp-admin`.. but after a second try, or navigation via UI (My Sites -> select Site -> Dashboard), it works :) For illustration, below is a screenshot with all our sites now. Rememeber, also the parent site e.g. `/prague` is considered a site (one that we probably won't use at all, called 4Water Prague), as well as root site `/` 4Water, that we'll use for 4Water page as opposed to Activity page)
 
-![screen.png](https://bitbucket.org/repo/Bjd6yM/images/3278429555-screen.png)
+![multisite3.png](http://www.marsik.sk/laci/4water/github/multisite3.png)
 
 - TIP3: to understand 'where you are', look always what is written on the top, next to the house icon :)
 
-![screen.png](https://bitbucket.org/repo/Bjd6yM/images/407908734-screen.png)
+![multisite.png](http://www.marsik.sk/laci/4water/github/multisite.png)
 
 - TIP4: sometimes the links in admin screw up a littlebit, e.g. in NETWORKS -> Clicking 'Dashboard' under the desired Network will get to weird `praguewp-admin` URL .. :( I got used to it, just using the My Sites -> roll down site -> Dashboard, or, putting url directly into the browser :)
 

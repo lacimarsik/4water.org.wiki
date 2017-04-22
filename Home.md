@@ -1,6 +1,6 @@
 # 4water.org developer wiki
 
-## How to
+## Contents
 - [Developer guide](https://github.com/lacimarsik/4water.org/wiki/Developer-guide)
 - [Multisite](https://github.com/lacimarsik/4water.org/wiki/Multisite)
 - [Multilanguage](https://github.com/lacimarsik/4water.org/wiki/Multilanguage)

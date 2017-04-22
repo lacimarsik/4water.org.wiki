@@ -8,7 +8,7 @@
 
 ## Wiki manual
 
-This wiki uses the [Markdown](http://daringfireball.net/projects/markdown/) syntax.
+This wiki uses the [Markdown](http://daringfireball.net/projects/markdown/) syntax. The wiki itself is actually a git repository, which means you can clone it, edit it locally/offline: `git clone https://github.com/lacimarsik/4water.org.wiki.git`
 
 Feel free to add any page that will help us develop the [4water.org](http://4water.org) site.
 

@@ -10,8 +10,8 @@ If you want to contribute to the development, this is our setup and workflow.
 
 Contact tech team to:
 
-* get an invite to Slack and Trello
-* get a (super)admin account to the wordpress on "production" http://4water.org/wp-admin
+* get an invite to Slack and Trello nad this repo as collaborator
+* get a superadmin account to the wordpress on "production" http://4water.org/wp-admin
 * get FTP credentials and Database access
 
 ### 2) Clone this repo and set-up wordpress locally
@@ -99,4 +99,4 @@ You can also use the `deploy.py` script:
 
 # Where from here?
 
-We now do have a [wiki](https://bitbucket.org/lacimarsik/4water/wiki/Home) so you can read about more topics, or just push some code in :)
+Browse more topics from [wiki](https://github.com/lacimarsik/4water.org/wiki), or just push some code in :)

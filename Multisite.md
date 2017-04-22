@@ -1,4 +1,4 @@
-1. Manual:
+## Manual
 https://codex.wordpress.org/Before_You_Create_A_Network and https://codex.wordpress.org/Create_A_Network
 
 Below is excerpt of how it is done, so you don't read the whole articles :)
@@ -6,7 +6,7 @@ Below is excerpt of how it is done, so you don't read the whole articles :)
 * Multisite is a network of sites under 1 WP installation. Sites are virtual: they do not have special folders. But each site has its own DB (`wp_1_`, `wp_2_`, ... tables), and media upload directory.
 * Plugins/themes are installed globally, and can be activated locally per site.
 
-#How to (what was done)
+# How to (what was done)
 * Prerequisite for localhost setup: Wiki [Using 4water.org virtual host on localhost](https://bitbucket.org/lacimarsik/4water/wiki/Using%204water.org%20virtual%20host%20on%20localhost%20(Linux))
 * Deactivate all plugins
 * Add `define( 'WP_ALLOW_MULTISITE', true );` to `wp-config.php`, above line `/* That's all, stop editing! Happy blogging. */`
@@ -32,7 +32,7 @@ _Note: If you run into PHP warnings with `sunrise.php`, try adding this line in 
 * Content: Uploads are now stored in `wp-content/uploads` in the folder structure `sites/<id of the site>/<year>/<month>`. That means your previous uploads just broke ;) Don't worry, now it should be safe to remove the broken links and the orphaned files from your system too... Simply using `live2loc.py` should get you all uploads from the production, Yay!! :) Also once multisite is up, the manual work of activating all plugins on each sub-site, enable Parallax One theme, and Customizer, should be next. BUT again, `live2loc.py` should get you all settings for all sites!! So if we took care of production we're fine. The only problem remains, that having `<# of sites>`-times duplicated all logos on server is a waste :( Either having default pics for all our stuff _hardcoded_, is a solution, or, somehow hacking the media in wp-admin to allow common pics :)
 * Final working examples of `wp-config.php` and `.htaccess` are in comments"
 
-#wp-config.php (local) example
+# wp-config.php (local) example
 ```
 ... lot of settings that are not changed ...
 
@@ -71,7 +71,7 @@ define('SUNRISE', TRUE);
 ... rest of the file ...
 ```
 
-#.htaccess (local) example
+# .htaccess (local) example
 ```
 RewriteEngine On
 RewriteBase /
@@ -89,10 +89,10 @@ RewriteRule ^([_0-9a-zA-Z-]+/)?(.*\.php)$ $2 [L]
 RewriteRule . index.php [L]
 ```
 
-#Tips for wp-admin and creating sites
+# Tips for wp-admin and creating sites
 Lastly, some useful tips, for creating sites, and how to navigate in wp-admin now ;)
 
-##Tips for wp-admin
+## Tips for wp-admin
 - TIP1: there is new `wp-admin/network` URL - it looks almost the same as normal wp-admin, but don't be fooled, it's different ... `4water.org/wp-admin` is to be considered an admin for a root 4Water site, whereas `4water.org/wp-admin/network` is SuperAdmin for all networks and sites! In UI you can get to Network admin when unrolling `My Sites` top menu item, it is listed first. Once in Network Admin, you can see you have other left menu items than you were used to!! Particularly, there is the NETWORKS menu item, to manage networks. Also, the Plugins / Appearance over here have some intriguing 'Network Activate'/'Network Deactivate' action buttons for plugins, and 'Network Enable / Disable' for themes. As expected, you can use this to enable Plugin / Theme globally.
 
 ![multisite2.png](http://www.marsik.sk/laci/4water/github/multisite2.png)
@@ -107,7 +107,7 @@ Lastly, some useful tips, for creating sites, and how to navigate in wp-admin no
 
 - TIP4: sometimes the links in admin screw up a littlebit, e.g. in NETWORKS -> Clicking 'Dashboard' under the desired Network will get to weird `praguewp-admin` URL .. :( I got used to it, just using the My Sites -> roll down site -> Dashboard, or, putting url directly into the browser :)
 
-##Creating Networks, and sites in network
+## Creating Networks, and sites in network
 - CREATE `/prague` NETWORK
 - Then go to My Sites -> Network Admin -> Sites and create `/language` SITE (careful, don't do `prague/language` as a site URL - it won't work.. )
 - Hierarchy will be achieved by this hack: go to `wp_X_options` where `X` is the newly created site id, fix URLs there (putting '/prague/language' instead of just '/language', or correcting slashes if it looks somewhat like '/praguelanguage'). Then go to `wp_blogs` and do just the same there (here i make it look with the end backslash too: '/prague/language/')). Also, adjust `site_id` for the blog. It is actually the id of the parent NETWORK, and you can find it in `wp_site` table. Yes, it's confusing .. in DB the vocab is contrary to our vocab.. `wp_site` = our networks, `wp_blogs` = our sites. Anyway, when you have set the parent to the blog (site), DONE, all should work now ;) Really, maybe this step is achievable by admin, but for me it didn't work. So I concluded that `sunrise.php` 2-level hierarchy hack implies that we don't have a 'standard' install, and we got to do such little hacks now .. 
@@ -117,5 +117,5 @@ _NOTE: The functionality that we're manually achieving above SHOULD be achievabl
 
 - TIP: if URLs of the sites screw up (e.g. as above playing with `->` button and 'unattaching' the sites from their network, which saves weird domain into db such as `http://network.zero` ...): Similarly as above, the first AID is: go to `wp_X_options` where `X` is the screwed-up site, fix URLs there, then go to `wp_blogs` and fit paths and set the parent `site_id` there.
 
-##Creating standalone site
+## Creating standalone site
 - Just go to `Sites -> Add new` in Network Admin, fill in the information and you have a stand-alone site! (Possibility to make a copy of an existing site if you choose 'Based on site')

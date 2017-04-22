@@ -1,4 +1,4 @@
-1. Our Multi-language is achieved by [MultilingualPress plugin](https://wordpress.org/plugins/multilingual-press/). The whole idea is only creating a new site in our Multi-Network, and giving it translated content. So MultilingualPress plugin is more of a helper to have nice transitions between language mutations (widget to switch language, and languages shown in wp-admin).
+Our Multi-language is achieved by [MultilingualPress plugin](https://wordpress.org/plugins/multilingual-press/). The whole idea is only creating a new site in our Multi-Network, and giving it translated content. So MultilingualPress plugin is more of a helper to have nice transitions between language mutations (widget to switch language, and languages shown in wp-admin).
 
 
 ## To add the language mutation site

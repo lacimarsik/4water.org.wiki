@@ -7,10 +7,10 @@
 
 _Note: 'Relationship' should be set for the original english mutation to achieve transition; 'Alternative language title' does not need to be specified, we are probably not gonna use it); 'Based on site' is useful, since it actually copies all Customizer content and activates plugins => saves a lot of time_
 
-![screen.png](https://bitbucket.org/repo/Bjd6yM/images/2481165341-screen.png)
+![multilingual.png](http://www.marsik.sk/laci/4water/github/multilingual.png)
 
 - Similar as [adding any other site under our network](https://bitbucket.org/lacimarsik/4water/wiki/Multisite#markdown-header-creating-networks-and-sites-in-network) achieve the hierarchy by fixing URLs in `wp_X_options` table, `/prague/dance/cz` is our new URL. Same in `wp_blogs`, and adjusting `site_id` to be the same as the sister (english) page has.
 - After site is created and functional, go to `NetworkAdmin -> Sites -> All sites`, click `Edit` on the new language mutation site, and under the `MultilingualPress` tab, fill in the 'Flag image URL' input. Using external URL such as http://img.freeflagicons.com/thumb/speech_bubble_icon/czech_republic/czech_republic_64.png should suffice for now.
 - As a last step, the `Language Switcher` widget needs to be added to Header area under `Appearance -> Widgets` (see below & make it similar for all Header areas). DONE!!
 
-![screen.png](https://bitbucket.org/repo/Bjd6yM/images/1165369371-screen.png)
+![multilingual2.png](http://www.marsik.sk/laci/4water/github/multilingual2.png)

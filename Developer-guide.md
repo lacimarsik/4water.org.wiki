@@ -8,9 +8,9 @@ If you want to contribute to the development, this is our setup and workflow.
 
 ### 1) Passwords and invites
 
-Contact tech team to:
+[Contact](mailto:laci.marsik@gmail.com) tech team to:
 
-* get an invite to Slack and Trello nad this repo as collaborator
+* get an invite to Slack and Trello and this repo as a collaborator
 * get a superadmin account to the wordpress on "production" http://4water.org/wp-admin
 * get FTP credentials and Database access
 

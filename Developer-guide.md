@@ -63,7 +63,7 @@ We have a:
 * online repo (this repository)
 * production server (4water.org)
 
-Say you want to make/modify another section on the front page. 
+Say you want to make/modify another section on the front page (and you are already a collaborator to this repo - if not, [contact us](mailto:laci.marsik@gmail.com) or [make a fork and pull request](https://github.com/lacimarsik/4water.org) as decribed in our README). 
 
 ### Make a new branch
 

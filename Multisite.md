@@ -7,7 +7,7 @@ Below is an excerpt of how it is done, so you don't read the whole articles :)
 * Plugins/themes are installed globally, and can be activated locally per site.
 
 # How to (what was done)
-* Prerequisite for localhost setup: Wiki [Using 4water.org virtual host on localhost](https://bitbucket.org/lacimarsik/4water/wiki/Using%204water.org%20virtual%20host%20on%20localhost%20(Linux))
+* Prerequisite for localhost setup: Wiki [Using 4water.org virtual host on localhost (Linux)](https://github.com/lacimarsik/4water.org/wiki/Using-4waterdev.org-virtual-host-on-localhost-(Linux))
 * Deactivate all plugins
 * Add `define( 'WP_ALLOW_MULTISITE', true );` to `wp-config.php`, above line `/* That's all, stop editing! Happy blogging. */`
 * After refresh, in wp-admin a new setting will be shown under `Tools->Network Setup`

@@ -63,7 +63,7 @@ We have a:
 * online repo (this repository)
 * production server (4water.org)
 
-Say you want to make/modify another section in on the front page. 
+Say you want to make/modify another section on the front page. 
 
 ### Make a new branch
 

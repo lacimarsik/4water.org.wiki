@@ -53,7 +53,7 @@ Run `./live2loc.py -h` if in doubt
 
 The idea is to separate development of the website and filling it with content. What is in this repo should be only the former, while the actual content (images, texts) will be filled in on the production server, in wp-admin. In other words, here we develop the site so that it's customizable and the content can be changed later by anyone in wp-admin.
 
-To make all work as expected, you may have to set up a virtual host on your local machine. See [this guide](https://github.com/lacimarsik/4water.org/wiki/Using-4waterdev.org-virtual-host-on-localhost-(Linux)) to make it work.
+To make all work as expected (in regards to Multisite - multiple sites for every 4water city), you may have to set up a virtual host on your local machine. See [this guide](https://github.com/lacimarsik/4water.org/wiki/Using-4waterdev.org-virtual-host-on-localhost-(Linux)) to make it work.
 
 # WORKFLOW
 

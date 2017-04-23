@@ -1,7 +1,7 @@
 ## Manual
 https://codex.wordpress.org/Before_You_Create_A_Network and https://codex.wordpress.org/Create_A_Network
 
-Below is excerpt of how it is done, so you don't read the whole articles :)
+Below is an excerpt of how it is done, so you don't read the whole articles :)
 
 * Multisite is a network of sites under 1 WP installation. Sites are virtual: they do not have special folders. But each site has its own DB (`wp_1_`, `wp_2_`, ... tables), and media upload directory.
 * Plugins/themes are installed globally, and can be activated locally per site.
